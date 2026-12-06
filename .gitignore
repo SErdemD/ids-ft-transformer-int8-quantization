@@ -1,0 +1,18 @@
+# Python / sanal ortam
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# İsteğe bağlı yeniden eğitim çıktısı (TRAIN = True)
+models/model_yeniden_egitim.pt
+
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
